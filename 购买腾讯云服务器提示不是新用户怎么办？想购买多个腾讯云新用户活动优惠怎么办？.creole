@@ -1,4 +1,4 @@
-![11](https://github.com/cloudreve/Cloudreve/releases/download/3.5.3/cloudreve_3.5.3_windows_amd64.zip)
+
 腾讯云买不了的提示“无法购买“，可以换个人的身份证就行了，用家里人或者朋友的身份都可以！
 ![d0c4565d0d75460ede3c078f7beb8244](https://user-images.githubusercontent.com/114216456/227786929-9c0f0bd4-3387-42d1-a28a-b147df1db8e7.jpg)
 ![e7e77e9d3d3f9a90701020e9e0b1f4d3](https://user-images.githubusercontent.com/114216456/227786430-fbe3f3e9-81b1-48f2-9d84-8de8f6cafe2c.jpg)
